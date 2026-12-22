@@ -48,13 +48,31 @@ namespace DoubleJumpV3
 #endif
         }
 #if ENABLE_INPUT_SYSTEM
+        internal static string GenerateGameplay()
+        {
+            folder=null;
+            var data=ScriptableObject.CreateInstance<LevelPairConfig>();
+            try
+            {
+                Build(data,"03_Game.unity");
+                if(string.IsNullOrEmpty(folder)) return null;
+                var path=folder+"/03_Game.unity";
+                if(!AssetDatabase.LoadAssetAtPath<SceneAsset>(path)) throw new IOException(path);
+                return path;
+            }
+            finally
+            {
+                if(data && !AssetDatabase.Contains(data)) DestroyImmediate(data);
+            }
+        }
+
         static Sprite tile,triangle;
         static PhysicsMaterial2D smooth;
         static string folder;
         static readonly Color green=new Color(.19f,.74f,.52f);
         static readonly Color red=new Color(1,.19f,.26f);
 
-        static void Build(LevelPairConfig data)
+        static void Build(LevelPairConfig data,string sceneFile="DoubleJumpV3.unity")
         {
             if(data.upper.Length==0 || data.upper.Length!=data.lower.Length)
             {
@@ -144,7 +162,7 @@ namespace DoubleJumpV3
                     AddRelays(game,i,data.upper[i]);
             for(int i=1;i<game.sections.Length;i++) game.sections[i].SetActive(false);
             AssetDatabase.SaveAssets();
-            if(!EditorSceneManager.SaveScene(scene,folder+"/DoubleJumpV3.unity"))
+            if(!EditorSceneManager.SaveScene(scene,folder+"/"+sceneFile))
                 Debug.LogError("씬 저장 실패");
             else Debug.Log($"Double Jump V3 | {game.sections.Length} levels | {scene.path}",root);
             Selection.activeGameObject=root;

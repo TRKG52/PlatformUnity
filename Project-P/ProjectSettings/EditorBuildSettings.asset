@@ -6,6 +6,24 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/DoubleJumpGenerated 4/01_Title.unity
+    guid: 49591b77de40f654a874d22f49d72d06
+  - enabled: 1
+    path: Assets/DoubleJumpGenerated 4/02_Controls.unity
+    guid: 083f86b6df817ac42b38a9291a677a93
+  - enabled: 1
+    path: Assets/DoubleJumpGenerated 4/03_Game.unity
+    guid: 2690f6ac6ecda344fa01b927abcb6315
+  - enabled: 1
+    path: Assets/DoubleJumpGenerated 1/01_Title.unity
+    guid: 86106fe6f2b49aa41b5daeb87f13300f
+  - enabled: 1
+    path: Assets/DoubleJumpGenerated 1/02_Controls.unity
+    guid: 9d90b46d067e18c4eb39f0a1bde1ef95
+  - enabled: 1
+    path: Assets/DoubleJumpGenerated 1/03_Game.unity
+    guid: 0b96d6abd2894c247a0a7a8a8cb09a5c
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:
