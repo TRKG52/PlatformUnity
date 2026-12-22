@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - Planet
+  - Player
+  - Ground
   layers:
   - Default
   - TransparentFX

@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c60a7ab6d049b5246b5b913b7794dcf0, type: 3}
+  m_Name: LevelPair
+  m_EditorClassIdentifier: Assembly-CSharp::DoubleJumpV3.LevelPairConfig
+  upper:
+  - start: 0
+    goal: 275.19998
+    route: cWgstdVh sUdhWtcg hVcsWpdt gWdtUshc
+    rank: 1
+    bottom: 0
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 252
+    route: xpWsjgdt VhqctxUs djsWgxpt xctVjhWq
+    rank: 2
+    bottom: 0
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 247.40004
+    route: bWjtxdgU cgVbsjhp tWbxjcds hqjbWxtd
+    rank: 3
+    bottom: 0
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 262.20004
+    route: mshWxbjd tVmgbxjs Wdjmhtbx gmbUjxtc
+    rank: 4
+    bottom: 0
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 327.99994
+    route: jmWxbths dcxVjmbg bjmWstxd xgUmbjch tWmxjbds
+    rank: 5
+    bottom: 0
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  lower:
+  - start: 0
+    goal: 275.19998
+    route: cWgstdVh sUdhWtcg hVcsWpdt gWdtUshc
+    rank: 1
+    bottom: 1
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 252
+    route: xpWsjgdt VhqctxUs djsWgxpt xctVjhWq
+    rank: 2
+    bottom: 1
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 247.40004
+    route: bWjtxdgU cgVbsjhp tWbxjcds hqjbWxtd
+    rank: 3
+    bottom: 1
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 262.20004
+    route: mshWxbjd tVmgbxjs Wdjmhtbx gmbUjxtc
+    rank: 4
+    bottom: 1
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  - start: 0
+    goal: 327.99994
+    route: jmWxbths dcxVjmbg bjmWstxd xgUmbjch tWmxjbds
+    rank: 5
+    bottom: 1
+    spikes: []
+    ceiling: 0
+    popup: 0
+    bridge: 0
+    ceilingX: 3
+    ceilingWidth: 3
+    ceilingTip: 2.1
+    popupX: 4
+    triggerX: 2
+    bridgeX: 14
+    height: 0.35
+  warning: 0.25
+  collapse: 0.7
+  active: 1
+  idle: 1

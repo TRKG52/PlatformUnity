@@ -9,3 +9,4 @@
 - New InputSystem 만들고 Unity6.0 기본으로 New InputSystem을 사용하게 만들어졌다. 
 
 
+## 병목 
