@@ -9,4 +9,6 @@
 - New InputSystem 만들고 Unity6.0 기본으로 New InputSystem을 사용하게 만들어졌다. 
 
 
-## 병목 
+## 에디터 코드 자주 발생하는 문제 해결방법 
+
+- error CS1010 : Newline in 
