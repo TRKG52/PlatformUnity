@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c75fd23cd79c70341ae449f32e12af14, type: 3}
+  m_Name: Spec_02_LightPlane
+  m_EditorClassIdentifier: Assembly-CSharp::AirplaneSpecData
+  airplaneName: "\uACBD\uBE44\uD589\uAE30 (LightPlane)"
+  maxSpeed: 24
+  acceleration: 12
+  deceleration: 4
+  takeoffSpeed: 10
+  liftForce: 20
+  pitchSpeed: 120
+  gravityScale: 1.3
