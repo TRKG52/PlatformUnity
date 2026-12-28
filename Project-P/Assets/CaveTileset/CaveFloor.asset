@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d1514134bc4fbd41bb739b1b9a49231, type: 3}
+  m_Name: CaveFloor
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.RuleTile
+  m_DefaultSprite: {fileID: 21300000, guid: 4fa476760318ca04c8eadf00bbc69f44, type: 3}
+  m_DefaultGameObject: {fileID: 0}
+  m_DefaultColliderType: 0
+  m_TilingRules:
+  - m_Id: 1
+    m_Sprites:
+    - {fileID: 21300000, guid: 8a657d2feece3784b9fa9c3ab9dc14d2, type: 3}
+    - {fileID: 21300000, guid: 82a01107021a7c34b820fd2d538a6e48, type: 3}
+    - {fileID: 21300000, guid: c1f39e33e6a74f84eaa070b7089923bd, type: 3}
+    - {fileID: 21300000, guid: 4fa476760318ca04c8eadf00bbc69f44, type: 3}
+    - {fileID: 21300000, guid: 7445c2d31a929c949b33127702e23b0a, type: 3}
+    - {fileID: 21300000, guid: 4fa476760318ca04c8eadf00bbc69f44, type: 3}
+    - {fileID: 21300000, guid: 7445c2d31a929c949b33127702e23b0a, type: 3}
+    - {fileID: 21300000, guid: 4fa476760318ca04c8eadf00bbc69f44, type: 3}
+    - {fileID: 21300000, guid: 7445c2d31a929c949b33127702e23b0a, type: 3}
+    - {fileID: 21300000, guid: 4fa476760318ca04c8eadf00bbc69f44, type: 3}
+    - {fileID: 21300000, guid: 7445c2d31a929c949b33127702e23b0a, type: 3}
+    - {fileID: 21300000, guid: 2b68e4ef76d2a7547ad3800cde2d16c7, type: 3}
+    - {fileID: 21300000, guid: 449cd9c2ae88f424d9a799381b54bbac, type: 3}
+    - {fileID: 21300000, guid: 7f8962a4295e88248ae2ae2e9e2d3091, type: 3}
+    m_GameObject: {fileID: 0}
+    m_MinAnimationSpeed: 1
+    m_MaxAnimationSpeed: 1
+    m_PerlinScale: 0.73
+    m_Output: 1
+    m_ColliderType: 0
+    m_RandomTransform: 0
+    m_Neighbors: 
+    m_NeighborPositions: []
+    m_RuleTransform: 0
