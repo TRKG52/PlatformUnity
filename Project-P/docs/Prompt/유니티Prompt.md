@@ -8,7 +8,17 @@
 - 과거의 유니티는 입력을 input. ~ 인풋 클래스를 사용해서 입력을 관리했다 . 
 - New InputSystem 만들고 Unity6.0 기본으로 New InputSystem을 사용하게 만들어졌다. 
 
+## 데이터
+- 유니티 데이터 ScriptableObject 만들어라 
+
 
 ## 에디터 코드 자주 발생하는 문제 해결방법 
 
-- error CS1010 : Newline in 
+- error CS1010 : Newline in constant 발생 안하게 만들어줘.
+
+
+
+## Script
+- monoBehaviour : 게임 오브젝트에 컴포넌트를 붙일수 있게 하는 기능 
+- 하나의 클래스 안에 MonoBehaviour 클래스가 2이상 있으면 유니티가 이 코드를 읽을떄 경고를 발생한다
+- XXXX script reference null missing  
