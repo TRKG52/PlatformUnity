@@ -22,3 +22,11 @@
 - monoBehaviour : 게임 오브젝트에 컴포넌트를 붙일수 있게 하는 기능 
 - 하나의 클래스 안에 MonoBehaviour 클래스가 2이상 있으면 유니티가 이 코드를 읽을떄 경고를 발생한다
 - XXXX script reference null missing  
+
+## UI 
+- NewInputSystem 만들어라
+- 한글이 기본폰트가 아닙니다. Text(legacy)만든다
+    - 1> TextMeshprougui로 만드세요
+    - 2> 오브젝트 - 컴포넌트 상세 설명서를 구성해라 
+        - 한글이 ㅁㅁㅁㅁ로 나옵니다
+        - TMP - Resources - Font를 한글로 변경  
