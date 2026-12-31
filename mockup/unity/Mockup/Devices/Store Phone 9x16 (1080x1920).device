@@ -1,0 +1,8 @@
+{
+  "friendlyName": "Store Phone 9x16 (1080x1920)",
+  "version": 1,
+  "screens": [
+    { "width": 1080, "height": 1920, "navigationBarHeight": 0, "dpi": 420 }
+  ],
+  "systemInfo": { "operatingSystem": "Android OS 14" }
+}

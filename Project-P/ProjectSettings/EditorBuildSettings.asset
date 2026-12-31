@@ -6,8 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/WebUIGame/Scenes/WebStyleUIGame.unity
-    guid: 86bfafe44af84174db0d91bb50d8c84f
+    path: Assets/Scenes/BootStrapScene.unity
+    guid: ff0f37cde89753f418d862b6574ea9c1
+  - enabled: 1
+    path: Assets/Scenes/ShopScene.unity
+    guid: b802f73bf7d9af347bf062061eacd0bd
+  - enabled: 1
+    path: Assets/Scenes/PlayScene.unity
+    guid: 81cd3bf670aef2a4387baa891d6317ff
+  - enabled: 1
+    path: Assets/Scenes/EndingScene.unity
+    guid: 76d910d17e509cf4a823286dc6446354
+  - enabled: 1
+    path: Assets/Scenes/TitleScene.unity
+    guid: c28a7b01642cb5a40adb907fd837c620
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,8 @@
+{
+  "friendlyName": "Store Tablet 9x16 (1440x2560)",
+  "version": 1,
+  "screens": [
+    { "width": 1440, "height": 2560, "navigationBarHeight": 0, "dpi": 320 }
+  ],
+  "systemInfo": { "operatingSystem": "Android OS 14" }
+}
